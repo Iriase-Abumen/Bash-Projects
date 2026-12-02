@@ -1,4 +1,4 @@
-bash-assignment#!/bin/bash
+bash-assignment#!/usr/bin/env
 
 PROJECT="bash-assignment"
 
